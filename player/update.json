@@ -254,7 +254,7 @@
         },
         "windows": {
           "file": "https://github.com/GerdBernd221/weismehl-media-player-updates/releases/download/v0.2.0-beta.2/WeismehlMediaPlayer-0.2.0-beta.2-windows.zip",
-          "sha256": "0936d654fb90608be09b5c5dca2b11e1e22883724bdd553642822887d90f9464"
+          "sha256": "edb4e8d951d3a074e34973458fbefa2c9cab52545f6e9cf9da1561aca0062ad9"
         }
       },
       "installers": {
@@ -264,7 +264,7 @@
         },
         "windows": {
           "file": "https://github.com/GerdBernd221/weismehl-media-player-updates/releases/download/v0.2.0-beta.2/WeismehlMediaPlayer-0.2.0-beta.2-windows-installer.exe",
-          "sha256": "e8a9106ac243b6798645d911682fb7b6909e349f76ec9b86d86872787f6fcdd9"
+          "sha256": "ac43a8447324e8188ff30db627be25933ddaa50ccc560b1a3a7439adff493907"
         }
       },
       "notes_de": "- Stage: In „On the output“ kannst du einen Slice jetzt anfassen und als Ganzes ziehen. Punkte wählst du mit Klick, Umschalt-Klick oder einem Rahmen und bewegst sie gemeinsam; die Pfeiltasten schieben um 1 Bildpunkt, mit Umschalt um 10.\n- Stage: neues Werkzeug „Scale“ neben „Warp“ – einen Slice wie ein Fenster skalieren, mit acht Griffen.\n- Outputs in festen Formaten (neu): Stage → „+ Add“ bietet 9:16 (1080 × 1920), 4:5, 1:1 und 16:9. So ein Output braucht keinen Bildschirm; er ist für Stream und Recording gedacht, zum Beispiel für Instagram oder TikTok. „On the output“ zeigt sein Livebild.\n- Recording: Settings → Recording → „Also record an output“ schreibt eine zweite Datei im Format dieses Outputs, mit Ton.\n- Streaming: bis zu vier Ziele gleichzeitig unter Settings → Streaming → Destinations. Plattform wählen (YouTube, Twitch, Facebook, Instagram, TikTok, LinkedIn, Kick, Vimeo oder eine eigene Adresse), Schlüssel einfügen, als Bild Program oder einen Output nehmen. Jedes Ziel hat eigenes Start/Stop.\n- Mehrere Rechner: Director und Nodes sprechen jetzt über einen eigenen Anschluss – ein Node im Netz übernimmt die Show jetzt wirklich. Der Director merkt sich seine Nodes und holt sie von selbst wieder, auch nach einem Neustart. Director und Nodes brauchen dieselbe Version.\n- Testbild: zeigt jetzt den Timecode.\n- Outputs: „Ein Bildschirm zeigt nur einen Output“ gilt je Rechner – der Director nimmt einem Node nicht mehr das Bild.\n- Noch nicht an echter Technik geprüft: Streams an die echten Plattformen (bisher nur gegen einen Empfänger auf demselben Rechner) und Nodes über längere Zeit. Schreib uns über Help → Report a bug or ask for a feature, was dir auffällt."
